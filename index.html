@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ededeb">
+  <meta name="description" content="Shop new finds and one-of-a-kind pre-loved pieces at Rare n Deluxe. Browse the collection and order from wherever you are.">
+  <title>Rare n Deluxe — Wear Your Kind of Rare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Find your next favorite — new and pre-loved pieces, picked with care</div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Rare n Deluxe home"><span class="brand-mark" aria-hidden="true"><span class="brand-monogram">RnD</span></span><span class="brand-name">rare <span>n</span> deluxe.</span></a>
+      <button class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#shop">Shop all</a><a href="#story">Our story</a><a href="#tracker">Track order</a><a href="#visit">Visit us</a>
+      </div>
+      <div class="nav-actions"><button class="icon-btn" id="cart-open" aria-label="Open shopping bag">Bag <span class="cart-count" id="cart-count">0</span></button></div>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow">Good finds, good feeling</span>
+        <h1 id="hero-title">Wear Your Kind of <em>Rare.</em></h1>
+        <p>New favorites and one-of-a-kind pre-loved finds, chosen for the way you really live. Good style should feel like you — and fit your budget, too.</p>
+        <a class="button" href="#shop">Explore the collection <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-photo"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1300&q=85" alt="Fashion model showing a casual outfit"><div class="hero-photo-note">Find pieces that feel like you.<small>Rare n Deluxe · Wear Your Kind of Rare</small></div></div>
+    </section>
+    <div class="value-strip" aria-label="Shopping highlights">
+      <span><b>✳</b> New & pre-loved</span><span><b>✳</b> One-of-a-kind finds</span><span><b>✳</b> Made for every budget</span><span><b>✳</b> Shop anytime, anywhere</span>
+    </div>
+    <section class="section catalog-section" id="shop" aria-labelledby="shop-title">
+      <div class="section-heading">
+        <div><span class="eyebrow">The good stuff</span><h2 id="shop-title">Find your next favorite.</h2></div>
+        <p>From fresh new pieces to unique second-hand finds, every item has a little something special.</p>
+      </div>
+      <div class="filters" aria-label="Product filters">
+        <label class="search-field"><span aria-hidden="true">⌕</span><input class="field" id="search" type="search" placeholder="Search pieces..." aria-label="Search products"></label>
+        <select class="field" id="category-filter" aria-label="Filter by category"><option value="">All categories</option></select>
+        <select class="field" id="size-filter" aria-label="Filter by size"><option value="">All sizes</option></select>
+        <select class="field" id="color-filter" aria-label="Filter by color"><option value="">All colors</option></select>
+        <select class="field" id="condition-filter" aria-label="Filter by condition"><option value="">New & pre-loved</option><option value="Brand New">Brand New</option><option value="Second Hand">Second Hand</option></select>
+        <select class="field" id="price-filter" aria-label="Filter by price"><option value="">Any price</option><option value="0-500">Under ₱500</option><option value="500-1000">₱500 – ₱1,000</option><option value="1000-2000">₱1,000 – ₱2,000</option><option value="2000-99999">Over ₱2,000</option></select>
+        <button class="clear-filters" id="clear-filters" type="button">Clear filters</button>
+      </div>
+      <div class="result-line"><span id="result-count" aria-live="polite"></span><span>Thoughtfully found, ready for you</span></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="story-inner">
+        <div class="story-image"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1000&q=85" alt="A thoughtfully curated clothing rack in a boutique"></div>
+        <div class="story-copy">
+          <span class="eyebrow">A little about us</span>
+          <h2 id="story-title">Good clothes. Good finds. Good people.</h2>
+          <p>Rare n Deluxe is your neighborhood clothing shop with a little bit of everything. We bring together new styles and carefully picked pre-loved pieces so there’s something for every mood, every occasion, and every budget.</p>
+          <p>Now you can browse our latest finds from wherever you are. Take your time, find something that feels like you, and let us bring it to your door.</p>
+          <a class="button button-outline" href="#visit">Come say hello <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="section tracker-section" id="tracker" aria-labelledby="tracker-title">
+      <div>
+        <span class="eyebrow">Your order, in the know</span>
+        <h2 id="tracker-title">A little update goes a long way.</h2>
+        <p>Already ordered? Enter your order number to check the latest status. Your order number is shown after checkout and saved in this browser for this demo.</p>
+      </div>
+      <div class="tracker-box">
+        <form class="tracker-form" id="tracker-form">
+          <input class="field" id="tracking-number" type="text" placeholder="e.g. RND-123456" aria-label="Order number" required>
+          <button class="button" type="submit">Track order</button>
+        </form>
+        <div class="tracker-result" id="tracker-result" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <section class="store-info" id="visit" aria-label="Store information">
+    <div class="store-inner">
+      <div><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><span class="brand-monogram">RnD</span></span><span class="brand-name">rare <span>n</span> deluxe.</span></a><p>New favorites and one-of-a-kind pre-loved finds, picked with care and priced for real life.</p></div>
+      <div><h3>Come by the shop</h3><address>Rare n Deluxe Clothing Shop<br>Visit us at our local store.<br>For directions and current hours, message us before you drop in.</address></div>
+      <div><h3>Let’s keep in touch</h3><div class="contact-lines">Questions about a piece?<br><a href="mailto:hello@rarendeluxe.example">hello@rarendeluxe.example</a><br>Social media: www.RarenDeluxe.com</div></div>
+    </div>
+  </section>
+  <footer>© <span id="year"></span> Rare n Deluxe. Wear Your Kind of Rare.</footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="drawer-head"><h2 id="cart-title">Your bag</h2><button class="close-btn" id="cart-close" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <form class="checkout" id="checkout-form">
+      <h3>Delivery details</h3>
+      <label>Your name<input class="field" name="name" autocomplete="name" required></label>
+      <label>Email address<input class="field" name="email" type="email" autocomplete="email" required></label>
+      <label>Delivery area
+        <select class="field" name="area" id="shipping-area" required>
+          <option value="">Choose your area</option><option value="Metro Manila">Metro Manila — ₱80</option><option value="Luzon">Luzon (outside Metro Manila) — ₱120</option><option value="Visayas">Visayas — ₱160</option><option value="Mindanao">Mindanao — ₱180</option>
+        </select>
+      </label>
+      <label>Full delivery address<textarea class="field" name="address" autocomplete="street-address" rows="2" required></textarea></label>
+      <div class="totals"><div class="total-row"><span>Subtotal</span><span id="subtotal">₱0</span></div><div class="total-row"><span>Shipping</span><span id="shipping-total">Choose area</span></div><div class="total-row grand"><span>Total</span><span id="grand-total">₱0</span></div></div>
+      <button class="button" id="place-order" type="submit">Place demo order</button>
+      <p class="fine-print">Demo checkout only — no payment is collected and no real order is sent.</p>
+    </form>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>
